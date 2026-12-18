@@ -6,7 +6,7 @@
 
 <!-- TYPING ANIMATION -->
 <h2 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Hey%2C+I'm+Khushi+Hedau+%F0%9F%91%8B;B.Tech+Student+%F0%9F%8E%93;Aspiring+Data+Analyst+%F0%9F%93%8A;Web+Development+Enthusiast+%F0%9F%92%BB;Turning+Ideas+Into+Code+%E2%9C%A8" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Hey%2C+I'm+Khushi+Hedau+%F0%9F%91%8B;B.Tech+Student+%F0%9F%8E%93;+Data+Analyst+%F0%9F%93%8A;Web+Development+Enthusiast+%F0%9F%92%BB;Turning+Ideas+Into+Code+%E2%9C%A8" alt="Typing SVG" />
 </h2>
 
 <p align="center">
