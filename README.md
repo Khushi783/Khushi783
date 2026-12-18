@@ -1,78 +1,145 @@
 
-# Hey, I'm Khushi Hedau 👋
+<!-- ANIMATED HEADER -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=200&section=header&text=Khushi%20Hedau&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=35" width="100%"/>
+</p>
 
-### 💻 Developer | 📊 Aspiring Data Analyst | 🎓 B.Tech Student
+<!-- TYPING ANIMATION -->
+<h2 align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Hey%2C+I'm+Khushi+Hedau+%F0%9F%91%8B;B.Tech+Student+%F0%9F%8E%93;Aspiring+Data+Analyst+%F0%9F%93%8A;Web+Development+Enthusiast+%F0%9F%92%BB;Turning+Ideas+Into+Code+%E2%9C%A8" alt="Typing SVG" />
+</h2>
 
-Welcome to my GitHub profile! I am a third-year B.Tech student passionate about technology, problem-solving, and building practical projects.
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Khushi783&label=PROFILE+VIEWS&color=0e75b6&style=for-the-badge" />
+</p>
 
 ---
 
 ## 👩‍💻 About Me
 
-- 🎓 Pursuing B.Tech (3rd Year)
-- 📊 Interested in Data Analytics
-- 💻 Learning C++, JavaScript and Web Development
-- 🌱 Currently exploring Data Analytics and problem-solving
-- 🚀 Love building real-world projects
-- ✨ Always ready to learn something new!
+```yaml
+Name: Khushi Hedau
+Education: B.Tech - 3rd Year
+College: Acropolis Institute of Pharmaceutical Education and Research
+Location: Indore, India
+Primary Interest: Data Analytics
+Also Interested In:
+  - Web Development
+  - C++ Programming
+  - Data Structures & Algorithms
+  - Database Management
+Currently Learning:
+  - Data Analytics
+  - Advanced Excel
+  - SQL
+  - Problem Solving
+```
+
+- 🎓 Currently pursuing B.Tech.
+- 📊 Exploring the world of Data Analytics.
+- 💻 Building interactive web development projects.
+- 🌱 Always learning and improving my technical skills.
+- 🚀 Interested in solving real-world problems through technology.
 
 ---
 
-## 🛠️ Tech Stack
+## ⚡ My Tech Stack
 
-### Programming Languages
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+### 💻 Programming Languages
 
-### Frontend Development
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+<p>
+  <img src="https://skillicons.dev/icons?i=cpp,js" />
+</p>
 
-### Database & Tools
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+### 🎨 Frontend Development
+
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,react,ts" />
+</p>
+
+### 🗄️ Database & Tools
+
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql,git,github,vscode" />
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white"/>
+</p>
 
 ---
 
 ## 🚀 Featured Projects
 
-### 💧 JalSankalp – Water Management System
-A water management application designed to report water-related problems, manage complaints, and support efficient water resource management.
+<table>
+<tr>
+<td width="50%">
+
+### 💧 JalSankalp
+
+Water Management System
+
+- Water complaint reporting
+- Interactive map location
+- Admin and worker management
+- AI-based complaint analysis
 
 **Tech:** React, TypeScript, Node.js, Express, MySQL
 
+[View Project](https://github.com/Khushi783/JalSankalp)
+
+</td>
+<td width="50%">
+
 ### ⚙️ CPU Scheduling Simulator
-An interactive web-based simulator demonstrating CPU scheduling algorithms with Gantt charts, process calculations, and PDF reports.
+
+Interactive OS Scheduling Simulator
+
+- FCFS, SJF, SRTF
+- Priority Scheduling
+- Round Robin
+- Gantt charts and PDF reports
 
 **Tech:** HTML, CSS, JavaScript
 
-### 💰 Expense Tracker – ADA Project
-An expense tracking project demonstrating searching, sorting, and algorithm concepts.
+[View Project](https://github.com/Khushi783/CPU-Scheduling-)
+
+</td>
+</tr>
+<tr>
+<td width="50%">
+
+### 💰 Expense Tracker
+
+ADA Academic Project
+
+- Expense management
+- Searching algorithms
+- Sorting algorithms
+- Interactive interface
 
 **Tech:** HTML, CSS, JavaScript
 
+[View Project](https://github.com/Khushi783/Expence-Tracker-----ADA)
+
+</td>
+<td width="50%">
+
+### 🌱 More Projects Coming Soon!
+
+Currently learning, experimenting and building new things.
+
+</td>
+</tr>
+</table>
+
 ---
 
-## 📚 Currently Learning
-
-- 📊 Data Analytics
-- 📈 Advanced Microsoft Excel
-- 💻 C++ and Data Structures
-- 🧠 Problem Solving
-- 🗄️ SQL and Database Management
-
----
-
-## 📊 GitHub Statistics
+## 📊 GitHub Analytics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Khushi783&show_icons=true&theme=tokyonight&hide_border=true" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Khushi783&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Khushi783&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Khushi783&layout=compact&theme=tokyonight&hide_border=true" />
 </p>
 
 <p align="center">
@@ -81,19 +148,35 @@ An expense tracking project demonstrating searching, sorting, and algorithm conc
 
 ---
 
-## 🤝 Connect With Me
+## 🐍 Contribution Activity
 
-<p align="left">
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Khushi783/Khushi783/output/github-contribution-grid-snake-dark.svg" alt="GitHub contribution snake animation" />
+</p>
+
+---
+
+## 🤝 Let's Connect
+
+<p align="center">
   <a href="https://github.com/Khushi783">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
   <a href="https://www.linkedin.com/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
 </p>
 
 ---
 
-### ✨ "Learning, Building and Growing Every Day!"
+<h3 align="center">
+  ✨ "Learn. Build. Innovate. Repeat." ✨
+</h3>
 
-⭐ Thanks for visiting my profile!
+<p align="center">
+  Thanks for visiting my profile! 💙
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=100&section=footer" width="100%"/>
+</p>
