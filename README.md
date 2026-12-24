@@ -12,7 +12,11 @@
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=Khushi783&label=PROFILE+VIEWS&color=0e75b6&style=for-the-badge" />
 </p>
-
+<p align="center">
+  <a href="https://khushihedau-portfolio.vercel.app/">
+    <img src="https://img.shields.io/badge/🌐_VISIT_MY_PORTFOLIO-00C9A7?style=for-the-badge&logo=vercel&logoColor=white" />
+  </a>
+</p>
 ---
 
 ## 👩‍💻 About Me
