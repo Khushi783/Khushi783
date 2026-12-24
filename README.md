@@ -1,3 +1,15 @@
+ 
+<p align="center">
+  <a href="https://khushihedau-portfolio.vercel.app/">
+    <img src="https://img.shields.io/badge/EXPLORE-KHUSHI_HEDAU'S_PORTFOLIO-00C9A7?style=for-the-badge&logo=vercel&logoColor=white" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://khushihedau-portfolio.vercel.app/">
+    <strong>🌐 Visit My Personal Portfolio →</strong>
+  </a>
+</p>
 
 <!-- ANIMATED HEADER -->
 <p align="center">
